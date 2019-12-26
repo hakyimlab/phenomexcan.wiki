@@ -2,7 +2,7 @@
 Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) with Python 3.7. Download this repo content into some directory (referred to as `REPO_PATH` below), and create a new Conda environment with this command:
 
 ```bash
-$ conda env create -n YOUR_CONDA_ENV_NAME -f env/environment.yml
+$ conda env create -n YOUR_CONDA_ENV_NAME -f [REPO_PATH]/env/environment.yml
 ```
 
 Before running the code below, make sure to activate the environment and modify your `PYTHONPATH` variable:
