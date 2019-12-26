@@ -25,7 +25,7 @@ If you want to run everything from scratch, check out these directories:
  * [scripts/020_torus](https://github.com/hakyimlab/phenomexcan/tree/master/scripts/020_torus)
  * [scripts/030_fastenloc](https://github.com/hakyimlab/phenomexcan/tree/master/scripts/030_fastenloc)
 
-# Downloading raw/base results and needed data
+## Downloading raw/base results and needed data
 If you just want to run the postprocessing scripts on these results, you can avoid running everything from scratch by downloading raw results. To automatically download all results and needed data for postprocessing, run these commands:
 ```bash
 $ cd [REPO_PATH]/scripts/100_postprocessing/
