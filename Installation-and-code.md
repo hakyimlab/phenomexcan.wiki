@@ -5,7 +5,7 @@ Download this repo content into some directory (referred to as `REPO_PATH` below
 $ conda env create -n YOUR_CONDA_ENV_NAME -f env/environment.yml
 ```
 
-Before running the code below, make sure to modify your PYTHONPATH variable:
+Before running the code below, make sure to modify your `PYTHONPATH` variable:
 ```bash
 $ conda activate YOUR_CONDA_ENV_NAME
 $ export PYTHONPATH="[REPO_PATH]/src:$PYTHONPATH"
