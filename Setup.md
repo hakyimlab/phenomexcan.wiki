@@ -5,7 +5,7 @@ Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) with Python 
 $ conda env create -n YOUR_CONDA_ENV_NAME -f env/environment.yml
 ```
 
-Before running the code below, make sure to modify your `PYTHONPATH` variable:
+Before running the code below, make sure to activate the environment and modify your `PYTHONPATH` variable:
 ```
 $ conda activate YOUR_CONDA_ENV_NAME
 $ export PYTHONPATH="[REPO_PATH]/src:$PYTHONPATH"
