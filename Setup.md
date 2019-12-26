@@ -13,12 +13,11 @@ $ export PYTHONPATH="[REPO_PATH]/src:$PYTHONPATH"
 
 # Generating results from scratch
 If you want to run everything from scratch (S-PrediXcan, S-MultiXcan, TORUS and fastENLOC), check out these directories:
-```
-scripts/000_spredixcan
-scripts/010_smultixcan
-scripts/020_torus
-scripts/030_fastenloc
-```
+
+ * [scripts/000_spredixcan](https://github.com/hakyimlab/phenomexcan/tree/master/scripts/000_spredixcan)
+ * [scripts/010_smultixcan](https://github.com/hakyimlab/phenomexcan/tree/master/scripts/010_smultixcan)
+ * [scripts/020_torus](https://github.com/hakyimlab/phenomexcan/tree/master/scripts/020_torus)
+ * [scripts/030_fastenloc](https://github.com/hakyimlab/phenomexcan/tree/master/scripts/030_fastenloc)
 
 If you just want to run the postprocessing scripts on these results, you can avoid running everything from scratch by downloading raw results (see next section).
 
