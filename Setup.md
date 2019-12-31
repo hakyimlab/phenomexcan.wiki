@@ -31,3 +31,5 @@ If you just want to run the postprocessing scripts on these results, you can avo
 $ cd [REPO_PATH]/scripts/100_postprocessing/
 $ python 00_setup.py all
 ```
+
+For S-PrediXcan and fastENLOC results you also need to unpack each `.tar.bz2` file.
