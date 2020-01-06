@@ -2,4 +2,5 @@
 1. [Setup](https://github.com/hakyimlab/phenomexcan/wiki/Setup)
 1. [Postprocessing](https://github.com/hakyimlab/phenomexcan/wiki/Postprocessing)
 1. [Figures and tables](https://github.com/hakyimlab/phenomexcan/wiki/Figures)
+1. [CloudSQL and ShinyApp](https://github.com/hakyimlab/phenomexcan/wiki/shinyapp)
 1. [Updating PhenomeXcan](https://github.com/hakyimlab/phenomexcan/wiki/PhenomeXcanUpdate)
