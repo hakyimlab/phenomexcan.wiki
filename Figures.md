@@ -1,6 +1,6 @@
 # Figures and tables
 
-The notebooks in `scripts/150_validation` generate the figures for the manuscript.
+The notebooks in `scripts/150_validation` and `scripts/175_discovery` generate the figures for the manuscript.
 
 For example, to generate the ROC/PR curves:
 
