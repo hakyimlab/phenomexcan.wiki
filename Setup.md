@@ -30,6 +30,18 @@ If you just want to run the postprocessing scripts on these results, you can avo
 ```bash
 $ cd [REPO_PATH]/scripts/100_postprocessing/
 $ python 00_setup.py all
+...
+smultixcan_100001_raw_ccn30.tsv.gz: downloading... hash ok... done
+smultixcan_100002_raw_ccn30.tsv.gz: downloading... hash ok... done
+...
 ```
 
-For S-PrediXcan and fastENLOC results you also need to unpack each `.tar.bz2` file.
+For S-PrediXcan, fastENLOC and TORUS, archives (`.tar.bz2`) need to be unpacked. You can automatically download everything and get those archives unpacked by adding the `--extract-and-delete` parameter as shown below. Keep in mind that you need extra disk space for that.
+
+```bash
+$ python 00_setup.py all --extract-and-delete
+...
+spredixcan-100001_raw.tar.bz2: downloading... hash ok... uncompressing ...done
+spredixcan-100002_raw.tar.bz2: downloading... hash ok... uncompressing ...done
+...
+```
